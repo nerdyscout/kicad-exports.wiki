@@ -2,6 +2,7 @@
 # feature ideas
 ## most likely next version
 - [ ] adding local parameter `-p $FABHOUSE`/`--production $FABHOUSE` to generate a zipfile with gerbers, and bom+position files readable by the importer of the fabhouse. eg jlcpcb needs special headers in BoM. 
+- [ ] add kikit to gernate panels
 
 ## some when
 - [ ] update to Kicad v6
