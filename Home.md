@@ -1,9 +1,7 @@
 
 # feature ideas
 ## most likely next version
-- [x] ~~adding local parameter `-p $FABHOUSE`/`--production $FABHOUSE` to generate a zipfile with gerbers, and bom+position files readable by the importer of the fabhouse. eg jlcpcb needs special headers in BoM~~ - this is in latest kibot already included and needs no further changes by kicad-exports
-- [x] include 3d parts in model output
-- [ ] [kicad-boardview](https://github.com/whitequark/kicad-boardview)
+- [ ] .
 
 ## some when
 - [ ] update to Kicad v6
