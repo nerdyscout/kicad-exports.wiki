@@ -10,6 +10,7 @@
 
 ## tools I would love to see integrated into kibot
 - [ ] [kikit](https://github.com/yaqwsx/KiKit/releases/)
+- [] https://github.com/diorcety/KiBlenderCad
 
 ---
 
